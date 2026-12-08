@@ -1,29 +1,43 @@
 <!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#111"><title>Ingeniero White | Bar · Restó</title>
+<meta name="theme-color" content="#120d0e"><title>Ingeniero White | Bar · Restó</title>
+<meta name="description" content="Carta digital de Ingeniero White. Consultá nuestra carta y reservá por WhatsApp.">
 <style>
-:root{--r:#b51f2a;--bg:#101010;--p:#1d1d1d;--w:#f5f5f5}*{box-sizing:border-box}
-body{margin:0;background:radial-gradient(ellipse at top,#302020,#101010 55%);color:var(--w);font:16px/1.5 Arial,sans-serif}
-.wrap{max-width:850px;width:calc(100% - 32px);margin:auto}header{text-align:center;padding:54px 12px 34px;border-bottom:1px solid #48272a}
-.logo{width:62px;height:62px;border:2px solid var(--r);border-radius:14px;display:grid;place-items:center;margin:auto auto 14px;font-weight:900}
-h1{font-size:clamp(2rem,8vw,4rem);letter-spacing:.07em;margin:0}.sub{letter-spacing:.3em;color:#ddd;font-size:.8rem}
-.tag{display:inline-block;background:var(--r);padding:6px 16px;margin-top:18px;font-size:.75rem;letter-spacing:.15em;font-weight:bold}
-.intro{text-align:center;color:#bbb;margin:26px auto}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:24px 0 42px}
-.btn{padding:14px 22px;border-radius:7px;font-weight:bold;text-decoration:none;color:white;text-align:center}.red{background:var(--r)}.outline{border:1px solid #777;background:#191919}
-section{background:linear-gradient(145deg,#222,#171717);border:1px solid #383838;border-radius:12px;padding:22px;margin:0 0 20px}
-h2{font-size:1.25rem;letter-spacing:.08em;border-bottom:2px solid var(--r);padding-bottom:10px;margin:0 0 15px}
-h3{font-size:1rem;margin:18px 0 7px}ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:7px 18px}
-li{padding-left:15px;position:relative;color:#ddd}li:before{content:'';position:absolute;left:0;top:.65em;width:6px;height:6px;background:var(--r);border-radius:50%}
-small,.note{color:#aaa}footer{text-align:center;color:#888;padding:24px 10px 45px;font-size:.8rem}
-@media(max-width:520px){.actions .btn{width:100%}section{padding:18px}}
+:root{--red:#e12632;--red2:#8e111b;--bg:#100d0e;--panel:#21191a;--white:#fff;--muted:#c9bfc0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--white);font:16px/1.55 Arial,Helvetica,sans-serif;background:radial-gradient(ellipse at 50% -10%,#6b1c23 0,transparent 38%),radial-gradient(circle at 5% 35%,#351317 0,transparent 25%),radial-gradient(circle at 95% 70%,#321216 0,transparent 28%),#100d0e}
+a{color:inherit}.wrap{max-width:900px;width:calc(100% - 30px);margin:auto}
+header{position:relative;overflow:hidden;text-align:center;padding:56px 14px 38px;border-bottom:1px solid #743039;background:linear-gradient(135deg,rgba(120,15,25,.42),rgba(15,12,13,.1))}
+header:before,header:after{content:"";position:absolute;width:190px;height:190px;border:1px solid rgba(255,60,70,.18);border-radius:50%;top:-100px}
+header:before{left:-75px}header:after{right:-75px}
+.logo{width:78px;height:78px;border:3px solid var(--red);border-radius:18px;display:grid;place-items:center;margin:0 auto 15px;font-size:23px;font-weight:900;letter-spacing:.04em;background:linear-gradient(145deg,#e32a36,#78121b);box-shadow:0 0 28px #e126324d, inset 0 0 0 4px #ffffff18;transform:rotate(-3deg)}
+h1{font-size:clamp(2rem,8vw,4.2rem);letter-spacing:.075em;margin:0;font-weight:900;text-shadow:0 4px 22px #e1263240}
+.sub{letter-spacing:.34em;color:#f0dfe0;font-size:.82rem;margin-top:7px}
+.tag{display:inline-block;background:linear-gradient(100deg,var(--red2),var(--red));padding:8px 20px;margin-top:20px;font-size:.76rem;letter-spacing:.18em;font-weight:900;transform:skew(-7deg);box-shadow:0 7px 24px #e1263238}
+.intro{text-align:center;color:var(--muted);max-width:590px;margin:28px auto 22px;font-size:1.04rem}
+.actions{display:flex;gap:13px;justify-content:center;flex-wrap:wrap;margin:24px 0 44px}
+.btn{display:inline-block;padding:15px 23px;border-radius:8px;font-weight:900;text-decoration:none;color:white;text-align:center;letter-spacing:.04em;transition:transform .18s,box-shadow .18s}
+.btn:hover{transform:translateY(-3px);box-shadow:0 9px 25px #0008}
+.red{background:linear-gradient(110deg,#94121c,#ed2936);box-shadow:0 5px 20px #e1263240}
+.outline{border:1px solid #a85b61;background:linear-gradient(145deg,#292021,#171314)}
+section{position:relative;overflow:hidden;background:linear-gradient(145deg,rgba(48,34,36,.96),rgba(24,19,20,.97));border:1px solid #71343a;border-radius:15px;padding:23px;margin:0 0 20px;box-shadow:0 12px 30px #0005}
+section:after{content:"";position:absolute;right:-38px;top:-45px;width:130px;height:130px;border-radius:50%;background:radial-gradient(circle,#e1263220,transparent 70%);pointer-events:none}
+h2{font-size:1.27rem;letter-spacing:.09em;border-bottom:2px solid var(--red);padding-bottom:11px;margin:0 0 15px;text-shadow:0 2px 12px #e1263230}
+h3{font-size:1rem;margin:19px 0 8px;color:#ff737b}
+ul{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:8px 18px}
+li{padding-left:17px;position:relative;color:#f0e9e9}
+li:before{content:"";position:absolute;left:0;top:.67em;width:7px;height:7px;background:var(--red);border-radius:50%;box-shadow:0 0 8px #e1263280}
+.note{color:#c9bfc0}
+footer{text-align:center;color:#a99b9d;padding:26px 10px 48px;font-size:.8rem;letter-spacing:.12em}
+@media(max-width:520px){header{padding-top:42px}.actions .btn{width:100%}section{padding:19px}.intro{font-size:.96rem}}
 </style></head><body>
-<header><div class="logo">IW</div><h1>INGENIERO WHITE</h1><div class="sub">BAR · RESTÓ</div><div class="tag">CARTA DIGITAL</div></header>
-<main class="wrap"><p class="intro">Explorá nuestra carta y contactanos para hacer tu reserva.</p>
-<nav class="actions"><a class="btn red" href="#carta">VER CARTA</a><a class="btn outline" href="https://wa.me/5491169967588" target="_blank" rel="noopener">RESERVAR POR WHATSAPP</a></nav>
+<header><div class="logo">C.I.W</div><h1>INGENIERO WHITE</h1><div class="sub">BAR · RESTÓ</div><div class="tag">CARTA DIGITAL</div></header>
+<main class="wrap"><p class="intro">🍸 Una buena noche empieza por acá. Explorá nuestra carta y reservá tu lugar.</p>
+<nav class="actions"><a class="btn red" href="#carta">🍹 VER CARTA</a><a class="btn outline" href="https://wa.me/5491169967588" target="_blank" rel="noopener">📲 RESERVAR POR WHATSAPP</a></nav>
 <div id="carta">
-<section><h2>SIN ALCOHOL</h2><h3>Gaseosas</h3><ul><li>Coca-Cola (botella grande)</li><li>Sprite (botella grande)</li><li>7UP (lata)</li><li>Pepsi (lata)</li><li>Fanta (lata)</li><li>Agua tónica (lata)</li><li>Paso de los Toros Pomelo (lata)</li></ul><h3>Otras bebidas</h3><ul><li>Agua con y sin gas</li><li>Agua saborizada</li><li>Jugos</li></ul></section>
-<section><h2>CERVEZAS</h2><ul><li>Stella Artois</li><li>Budweiser</li><li>Corona</li><li>Brahma</li></ul><p class="note">Budweiser y Corona también en porrón.</p></section>
-<section><h2>VINOS</h2><ul><li>Finca Las Moras</li><li>Rutini</li><li>Cordero con Piel de Lobo</li><li>Trumpeter</li><li>Santa Julia (blanco)</li><li>Rosado</li></ul></section>
-<section><h2>TRAGOS &amp; DESTILADOS</h2><h3>Tragos clásicos</h3><ul><li>Fernet</li><li>Campari</li><li>Vodka</li><li>Gin</li></ul><h3>Coctelería</h3><ul><li>Negroni</li><li>Cuba Libre</li><li>Caipirinha</li><li>Daiquiri</li><li>Sex on the Beach</li><li>Tinto de verano</li><li>Jägermeister</li></ul><h3>Aperitivos</h3><ul><li>Gancia</li><li>Cinzano</li><li>Cazalis</li></ul><h3>Whiskies</h3><ul><li>Johnnie Walker Red Label</li><li>Johnnie Walker Black Label</li><li>J&amp;B</li><li>White Horse</li><li>Blenders</li></ul><h3>Otros destilados</h3><ul><li>Vodka saborizado</li><li>Ron</li><li>Gordon’s Gin</li><li>Gin Aconcagua</li></ul></section>
-</div><div class="actions"><a class="btn red" href="https://wa.me/5491169967588" target="_blank" rel="noopener">HACÉ TU RESERVA</a></div></main>
-<footer>INGENIERO WHITE · BAR · RESTÓ</footer></body></html>
+<section><h2>🥤 SIN ALCOHOL</h2><h3>Gaseosas</h3><ul><li>Coca-Cola (botella grande)</li><li>Sprite (botella grande)</li><li>7UP (lata)</li><li>Pepsi (lata)</li><li>Fanta (lata)</li><li>Agua tónica (lata)</li><li>Paso de los Toros Pomelo (lata)</li></ul><h3>Otras bebidas</h3><ul><li>Agua con y sin gas</li><li>Agua saborizada</li><li>Jugos</li></ul></section>
+<section><h2>🍺 CERVEZAS</h2><ul><li>Stella Artois</li><li>Budweiser</li><li>Corona</li><li>Brahma</li></ul><p class="note">Budweiser y Corona también en porrón.</p></section>
+<section><h2>🍷 VINOS</h2><ul><li>Finca Las Moras</li><li>Rutini</li><li>Cordero con Piel de Lobo</li><li>Trumpeter</li><li>Santa Julia (blanco)</li><li>Rosado</li></ul></section>
+<section><h2>🍹 TRAGOS &amp; DESTILADOS</h2><h3>Tragos clásicos</h3><ul><li>Fernet</li><li>Campari</li><li>Vodka</li><li>Gin</li></ul><h3>Coctelería</h3><ul><li>Negroni</li><li>Cuba Libre</li><li>Caipirinha</li><li>Daiquiri</li><li>Sex on the Beach</li><li>Tinto de verano</li><li>Jägermeister</li></ul><h3>Aperitivos</h3><ul><li>Gancia</li><li>Cinzano</li><li>Cazalis</li></ul><h3>Whiskies</h3><ul><li>Johnnie Walker Red Label</li><li>Johnnie Walker Black Label</li><li>J&amp;B</li><li>White Horse</li><li>Blenders</li></ul><h3>Otros destilados</h3><ul><li>Vodka saborizado</li><li>Ron</li><li>Gordon’s Gin</li><li>Gin Aconcagua</li></ul></section>
+</div><div class="actions"><a class="btn red" href="https://wa.me/5491169967588" target="_blank" rel="noopener">📲 HACÉ TU RESERVA</a></div></main>
+<footer>C.I.W · INGENIERO WHITE · BAR · RESTÓ</footer></body></html>
